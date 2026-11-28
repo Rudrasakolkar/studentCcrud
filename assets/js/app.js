@@ -19,38 +19,45 @@ const button = document.getElementById('updatestdBtn');
 
 let stdArr = [
     {
-        fname: 'Rohit',
-        lname: 'sharma',
-        email: 'rohits@gmail.com',
-        contact: 9876545689,
-        age: 32,
-        Gender: 'Male',
-        BGroup: 'A+',
-        stdId: 123
+        id: "1",
+        studentId: "01",
+        fullname: "Rudrani Sakolkar",
+        email: "rudra@gmail.com",
+        phone: "1234567890",
+        address: "Pune"
     },
     {
-        fname: 'sachin',
-        lname: 'Tendulkar',
-        email: 'sachinT@gmail.com',
-        contact: 8743245789,
-        age: 35,
-        Gender: 'Male',
-        BGroup: 'B+',
-        stdId: 124
+        id: "2",
+        studentId: "02",
+        fullname: "Snehal Salunkhe",
+        email: "snehal@gmail.com",
+        phone: "1234567890",
+        address: "Pune"
     },
     {
-        
-    fname: 'Aastha',
-    lname: 'Vilegave',
-    email: 'aastha@gmail.com',
-    contact: 9876543210,
-    age: 20,
-    Gender: 'Female',
-    BGroup: 'AB+',
-    stdId: 125
-    
+        id: "3",
+        studentId: "03",
+        fullname: "Purvaja Patil",
+        email: "purvaja@gmail.com",
+        phone: "1234567890",
+        address: "Pune"
+    },
+    {
+        id: "4",
+        studentId: "04",
+        fullname: "Poonam Dhake",
+        email: "poonam@gmail.com",
+        phone: "1234567890",
+        address: "Pune"
+    },
+    {
+        id: "5",
+        studentId: "05",
+        fullname: "Aboli Gade",
+        email: "aboli@gmail.com",
+        phone: "1234567890",
+        address: "Pune"
     }
-];
 
 
 function read(arr) {
