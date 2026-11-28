@@ -19,45 +19,51 @@ const button = document.getElementById('updatestdBtn');
 
 let stdArr = [
     {
-        id: "1",
-        studentId: "01",
-        fullname: "Rudrani Sakolkar",
-        email: "rudra@gmail.com",
-        phone: "1234567890",
-        address: "Pune"
+        fname: 'Rudrani ',
+        lname: 'Sakolkar',
+        email: 'rudra@gmail.com',
+        contact: 345678909,
+        age: 26,
+        Gender: 'Female',
+        BGroup: 'AB+',
+        stdId: 123
     },
     {
-        id: "2",
-        studentId: "02",
-        fullname: "Snehal Salunkhe",
-        email: "snehal@gmail.com",
-        phone: "1234567890",
-        address: "Pune"
+        fname: 'Senahl',
+        lname: 'Salunkhe',
+        email: 'snehal@gmail.com',
+        contact: 989767564 ,
+        age: 25,
+        Gender: 'Female',
+        BGroup: 'B+',
+        stdId: 124
     },
     {
-        id: "3",
-        studentId: "03",
-        fullname: "Purvaja Patil",
-        email: "purvaja@gmail.com",
-        phone: "1234567890",
-        address: "Pune"
+        
+    fname: 'Aastha',
+    lname: 'Vilegave',
+    email: 'aastha@gmail.com',
+    contact: 9876543210,
+    age: 25,
+    Gender: 'Female',
+    BGroup: 'AB+',
+    stdId: 125
+    
     },
+
     {
-        id: "4",
-        studentId: "04",
-        fullname: "Poonam Dhake",
-        email: "poonam@gmail.com",
-        phone: "1234567890",
-        address: "Pune"
-    },
-    {
-        id: "5",
-        studentId: "05",
-        fullname: "Aboli Gade",
-        email: "aboli@gmail.com",
-        phone: "1234567890",
-        address: "Pune"
+    fname: 'Aboli',
+    lname: 'Gade',
+    email: 'aastha@gmail.com',
+    contact: 9086543210,
+    age: 25,
+    Gender: 'Female',
+    BGroup: 'A+',
+    stdId: 126
+
+
     }
+];
 
 
 function read(arr) {
