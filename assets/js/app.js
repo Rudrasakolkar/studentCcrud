@@ -198,16 +198,22 @@ function onstdUpdate(){
 //     } 
 // }
 
-function onDelete(ele){
-    let getConfirm = confirm('Are You Sure ?') //boolean
-    let Delete_ID = ele.getAttribute('data-id')
-    // cl(Delete_ID);
-    let getIndex = stdArr.findIndex(t => {return t.stdId == Delete_ID});
-    stdArr.splice(getIndex,1);
-    const deltr=document.getElementById(Delete_ID);
-    ele.closest("tr").remove()
-   
+
+function onDelete(ele) {
+    let getConfirm = confirm('Are You Sure?');
+    if (getConfirm) {
+        let Delete_ID = ele.getAttribute('data-id');
+        let getIndex = stdArr.findIndex(t => {
+            return t.stdId == Delete_ID;
+        });
+        if (getIndex !== -1) {
+            stdArr.splice(getIndex, 1);
+            read(stdArr);
+            console.log(stdArr);
+        }
+    }
 }
+
 
 stdForm.addEventListener('submit',onStdAdd);
 button.addEventListener('click', onstdUpdate)
